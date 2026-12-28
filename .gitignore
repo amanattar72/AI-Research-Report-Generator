@@ -1,0 +1,5 @@
+.env
+.venv
+tests
+tests_project.py
+template.py
